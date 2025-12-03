@@ -48,7 +48,7 @@
             Esta es una página creada usando HTML y publicada utilizando GitHub Pages.
         </p>
         <p>
-            Aquí presento un ejemplo simple de estructura web con diseño elegante en tonos dorados.
+            Aquí presento un diseño elegante en tonos dorados para la entrega del profesor.
         </p>
     </div>
 
